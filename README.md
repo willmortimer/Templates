@@ -16,6 +16,34 @@ Copyable project scaffolds for **local development** in containers: bind-mounted
 
 Longer background: [`docs/philosophy.md`](docs/philosophy.md).
 
+## Templates
+
+| Folder | Summary |
+|--------|---------|
+| `base` | Minimal Ubuntu workspace |
+| `pnpm-vite` | pnpm + Vite-oriented frontend |
+| `pnpm-next-postgres` | pnpm + Next.js + Postgres |
+| `pnpm-fastapi-postgres` | pnpm frontend + Python (uv) + Postgres |
+| `pnpm-monorepo` | pnpm workspace + Turborepo placeholders |
+| `python-uv-fastapi` | Python (uv) API + Postgres |
+| `python-uv-cli` | Python (uv) CLI (Typer example) |
+| `rust-cli` | Rust binary + Cargo cache volumes |
+| `rust-web-service` | Rust service + Postgres + Redis |
+| `unix-cli-sandbox` | Shell, Bats, ShellCheck |
+| `fullstack-minimal` | Node (pnpm) + Postgres + Redis, placeholder layout |
+
+Details: [`docs/template-matrix.md`](docs/template-matrix.md).
+
+## Verify locally
+
+After changing templates, run:
+
+```bash
+bash shared/scripts/check-template.sh
+```
+
+Optional: `docker compose -f templates/<name>/.devcontainer/compose.yaml config` from the repository root.
+
 ## Repository layout
 
 ```text
