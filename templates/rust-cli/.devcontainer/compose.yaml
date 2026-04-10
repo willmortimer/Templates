@@ -1,0 +1,18 @@
+services:
+  workspace:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    init: true
+    command: sleep infinity
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace:cached
+      - rust-cargo-registry:/home/vscode/.cargo/registry
+      - rust-cargo-git:/home/vscode/.cargo/git
+      - rust-target:/workspace/target
+
+volumes:
+  rust-cargo-registry:
+  rust-cargo-git:
+  rust-target:
