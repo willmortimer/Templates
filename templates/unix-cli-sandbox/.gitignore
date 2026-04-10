@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.env
+.env.*
+!.env.example
+
+*.log
+.devcontainer/devcontainer-local.json

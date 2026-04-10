@@ -1,0 +1,2 @@
+# ShellCheck project configuration (see shellcheck man page for directives).
+external-sources=true

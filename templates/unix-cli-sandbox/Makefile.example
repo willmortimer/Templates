@@ -1,0 +1,8 @@
+# Example Makefile — copy to Makefile and customize.
+.PHONY: check test
+
+check:
+	shellcheck scripts/*.sh
+
+test:
+	bats bats/
