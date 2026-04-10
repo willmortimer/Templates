@@ -1,0 +1,16 @@
+services:
+  workspace:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    init: true
+    command: sleep infinity
+    working_dir: /workspace
+    environment:
+      PNPM_HOME: /home/node/.local/share/pnpm
+    volumes:
+      - ..:/workspace:cached
+      - pnpm-store:/home/node/.local/share/pnpm/store
+
+volumes:
+  pnpm-store:
