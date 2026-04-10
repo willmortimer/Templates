@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+ROOT="$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)"
+export COMPOSE_FILE="${COMPOSE_FILE:-$ROOT/.devcontainer/compose.yaml}"
+cd "$ROOT"
+exec docker compose "$@"
