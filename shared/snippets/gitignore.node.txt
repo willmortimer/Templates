@@ -1,0 +1,9 @@
+# Merge hints for Node / pnpm projects (append to .gitignore)
+node_modules/
+.pnpm-store/
+.npm/
+.turbo/
+.next/
+dist/
+coverage/
+*.tsbuildinfo

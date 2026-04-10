@@ -1,0 +1,3 @@
+# Merge hints for Rust projects (append to .gitignore)
+/target/
+**/*.rs.bk
